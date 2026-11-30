@@ -11,7 +11,7 @@
 
 ---
 
-## 🛠️ Tecnologias e ferramentas | Tech Stack
+##  Tecnologias e ferramentas | Tech Stack
 
 <div align="center">
 
@@ -39,7 +39,7 @@
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <div align="center">
 
@@ -55,7 +55,7 @@
 
 ---
 
-## 🐍 My Contributions
+##  My Contributions
 
 <div align="center">
 
@@ -66,7 +66,7 @@
 ---
 
 
-## 📫 Contato | Let's Connect
+##  Contato | Let's Connect
 
 <div align="center">
 
@@ -80,7 +80,7 @@
 
 <div align="center">
 
-### "Always learning, always building. 🚀"
+### "Always learning, always building. "
 
 **Desenvolvido por Lucas Vinicius | Built with passion for technology.**
 
